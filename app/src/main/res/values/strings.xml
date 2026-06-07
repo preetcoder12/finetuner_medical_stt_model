@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">PulseSTT</string>
+    <string name="title_medical_stt">PulseSTT - Medical Speech to Text</string>
+    <string name="mic_description">Microphone Button</string>
+</resources>

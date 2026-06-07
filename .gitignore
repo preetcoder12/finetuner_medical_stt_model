@@ -1,0 +1,26 @@
+# Android / Gradle
+.gradle/
+build/
+app/build/
+local.properties
+.cxx/
+*.apk
+*.aar
+
+# ONNX Models & Large Binary Files (Exceeds GitHub's 100MB limit)
+*.onnx
+*.onnx.bak
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.ipynb_checkpoints/
